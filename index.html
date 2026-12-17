@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Star Catcher Deluxe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="tag">ARCADE • CATCH • UPGRADE</p>
+    <h1>⭐ Star Catcher</h1>
+    <p>Catch stars, collect coins, and customize your game!</p>
+  </header>
+
+  <section class="topbar">
+    <div class="stat"><span>ROUND SCORE</span><b id="score">0</b></div>
+    <div class="stat"><span>YOUR POINTS</span><b id="coins">0</b></div>
+    <div class="stat"><span>TIME</span><b id="time">45</b></div>
+  </section>
+
+  <section class="game-card">
+    <div class="stage">
+      <canvas id="game" width="480" height="540"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="dialog">
+          <div class="big">🌟</div>
+          <h2 id="message">Ready to play?</h2>
+          <p id="details">Catch stars to earn points. Spend them in the shop for upgrades!</p>
+          <button class="primary" id="start">Start Game</button>
+        </div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="left" aria-label="Move left">◀</button>
+      <span>Use ← → keys, buttons, or drag on the game</span>
+      <button id="right" aria-label="Move right">▶</button>
+    </div>
+    <p class="hint">⭐ Star: +10 points &nbsp; • &nbsp; 💣 Bomb: lose one life</p>
+  </section>
+
+  <section class="shop">
+    <div class="shop-heading">
+      <div><p class="tag">POINTS STORE</p><h2>🛍️ Upgrade Shop</h2></div>
+      <p class="balance">Balance: <b id="shop-coins">0</b> pts</p>
+    </div>
+    <div class="items">
+      <article class="item">
+        <div class="item-icon">🛡️</div><div class="item-info"><h3>Star Shield</h3><p>Protects you from one bomb in your next round.</p><b>100 points</b></div>
+        <button class="buy" data-item="shield">Buy</button>
+      </article>
+      <article class="item">
+        <div class="item-icon">🧲</div><div class="item-info"><h3>Star Magnet</h3><p>Attracts stars from a little farther away for one round.</p><b>150 points</b></div>
+        <button class="buy" data-item="magnet">Buy</button>
+      </article>
+      <article class="item">
+        <div class="item-icon">🧺</div><div class="item-info"><h3>Golden Basket</h3><p>A shiny basket upgrade. Keep it permanently!</p><b>200 points</b></div>
+        <button class="buy" data-item="basket">Buy</button>
+      </article>
+      <article class="item scroll-item">
+        <div class="item-icon">📜</div><div class="item-info"><h3>Secret Scroll</h3><p>A special letter is waiting for whoever unlocks it.</p><b>100 points</b></div>
+        <button class="buy" data-item="scroll">Buy</button>
+      </article>
+    </div>
+    <p class="shop-note">Your points and purchased items are saved in this browser.</p>
+  </section>
+  <footer>Star Catcher Deluxe · Have fun collecting!</footer>
+</main>
+
+<div class="modal" id="scroll-modal" aria-hidden="true">
+  <div class="letter">
+    <button class="close" id="close-letter" aria-label="Close">×</button>
+    <div class="scroll-art">📜</div>
+    <p class="letter-label">A LITTLE MESSAGE FOR YOU</p>
+    <h2>Dear you,</h2>
+    <p class="letter-message">ilove you baby, i made this game just for you</p>
+    <div class="heart">♡</div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
