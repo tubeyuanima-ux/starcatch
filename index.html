@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Star Catcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="tag">ARCADE GAME</p>
+      <h1>⭐ Star Catcher</h1>
+      <p>Catch stars and avoid the bombs!</p>
+    </header>
+    <section class="scores">
+      <div> SCORE <b id="score">0</b></div>
+      <div> BEST <b id="best">0</b></div>
+      <div> TIME <b id="time">45</b></div>
+    </section>
+    <div class="stage">
+      <canvas id="game" width="480" height="560"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="dialog">
+          <div class="emoji">🌟</div>
+          <h2 id="message">Ready to play?</h2>
+          <p id="details">Move the basket to catch stars. Avoid bombs!</p>
+          <button id="start">Start Game</button>
+        </div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="left">◀</button>
+      <span>Use arrow keys or buttons</span>
+      <button id="right">▶</button>
+    </div>
+    <small>⭐ +10 points &nbsp; 💣 Lose one life</small>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
